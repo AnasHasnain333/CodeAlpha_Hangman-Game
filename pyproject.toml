@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hangman-game"
+version = "1.0.0"
+description = "A simple, professionally structured, text-based Hangman game."
+readme = "README.md"
+requires-python = ">=3.7"
+license = { text = "MIT" }
+authors = [
+    { name = "Anas Hasnain" }
+]
+keywords = ["hangman", "game", "cli", "python", "console-game"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Education",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Games/Entertainment :: Puzzle Games",
+]
+
+[project.scripts]
+hangman = "hangman.cli:main"
+
+[project.urls]
+Repository = "https://github.com/<your-username>/hangman-game"
+
+[tool.setuptools]
+packages = ["hangman"]
